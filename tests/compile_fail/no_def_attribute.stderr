@@ -15,3 +15,8 @@ help: a derive helper attribute with a similar name exists
 5 -     #[defx(field_num = 1, def_type = "int32")]
 5 +     #[def(field_num = 1, def_type = "int32")]
   |
+help: the derive macro `Proto` accepts the similarly named `def` attribute
+  |
+5 -     #[defx(field_num = 1, def_type = "int32")]
+5 +     #[def(field_num = 1, def_type = "int32")]
+  |
