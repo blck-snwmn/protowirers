@@ -11,6 +11,6 @@ proc-macro = true
 [dependencies]
 byteorder = "=1.5.1"
 syn={ version = "=3.0.10", features = ["full"] }
-proc-macro2="=1.0.107"
+proc-macro2="=1.0.109"
 quote = "=1.0.47"
 thiserror = "=2.0.24"
